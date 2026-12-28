@@ -1,0 +1,15 @@
+node_modules/
+.venv/
+.vscode/
+__pycache__/
+*.pyc
+.env
+.env.*
+*.log
+
+# Dataset besar tidak perlu masuk repositori GitHub
+Uang Baru/
+Uang Baru.zip
+
+Thumbs.db
+.DS_Store
