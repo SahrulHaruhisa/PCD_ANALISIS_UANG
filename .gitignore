@@ -1,4 +1,3 @@
-node_modules/
 .venv/
 .vscode/
 __pycache__/
@@ -6,6 +5,7 @@ __pycache__/
 .env
 .env.*
 *.log
+.streamlit/secrets.toml
 
 # Dataset besar tidak perlu masuk repositori GitHub
 Uang Baru/
